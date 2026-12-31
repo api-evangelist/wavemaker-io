@@ -64,5 +64,173 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Wavemaker is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://wavemaker.io/
+Wavemaker is a creative studio in one AI agent, made by Adwave Digital Inc. Users describe an ad, short film, music video, animation or campaign and the agent writes, designs, shoots, scores and edits the work with them. For developers it publishes an HTTP API for AI video and creative generation and a remote MCP server so external agents can drive Wavemaker, with developer documentation, pricing, a status page and help center on wavemaker.io.
+
+**Areas:** Company · Artificial Intelligence · Video Generation · Generative Media · Creative Studio · Advertising · MCP
+
+## Wavemaker on APIs.io
+
+Everything profiled for Wavemaker is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/wavemaker-io/](https://apis.io/providers/wavemaker-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (15)
+
+- [Wavemaker Artifacts API](https://apis.io/apis/wavemaker-io/wavemaker-io-artifacts-api/) — The Artifacts API from Wavemaker, for artifacts.
+- [Wavemaker Destinations API](https://apis.io/apis/wavemaker-io/wavemaker-io-destinations-api/) — The Destinations API from Wavemaker, for destinations.
+- [Wavemaker Downloads API](https://apis.io/apis/wavemaker-io/wavemaker-io-downloads-api/) — The Downloads API from Wavemaker, for downloads.
+- [Wavemaker Exports API](https://apis.io/apis/wavemaker-io/wavemaker-io-exports-api/) — The Exports API from Wavemaker, for exports.
+- [Wavemaker Health API](https://apis.io/apis/wavemaker-io/wavemaker-io-health-api/) — The Health API from Wavemaker, for health.
+- [Wavemaker Identity API](https://apis.io/apis/wavemaker-io/wavemaker-io-identity-api/) — The Identity API from Wavemaker, for identity.
+- [Wavemaker Outcomes API](https://apis.io/apis/wavemaker-io/wavemaker-io-outcomes-api/) — The Outcomes API from Wavemaker, for outcomes.
+- [Wavemaker Quotes API](https://apis.io/apis/wavemaker-io/wavemaker-io-quotes-api/) — The Quotes API from Wavemaker, for quotes.
+- [Wavemaker Routines API](https://apis.io/apis/wavemaker-io/wavemaker-io-routines-api/) — The Routines API from Wavemaker, for routines.
+- [Wavemaker Sessions API](https://apis.io/apis/wavemaker-io/wavemaker-io-sessions-api/) — The Sessions API from Wavemaker, for sessions.
+- [Wavemaker Shares API](https://apis.io/apis/wavemaker-io/wavemaker-io-shares-api/) — The Shares API from Wavemaker, for shares.
+- [Wavemaker Tools API](https://apis.io/apis/wavemaker-io/wavemaker-io-tools-api/) — The Tools API from Wavemaker, for tools.
+- [Wavemaker Uploads API](https://apis.io/apis/wavemaker-io/wavemaker-io-uploads-api/) — The Uploads API from Wavemaker, for uploads.
+- [Wavemaker Webhooks API](https://apis.io/apis/wavemaker-io/wavemaker-io-webhooks-api/) — The Webhooks API from Wavemaker, for webhooks.
+- [Wavemaker Workspace API](https://apis.io/apis/wavemaker-io/wavemaker-io-workspace-api/) — The Workspace API from Wavemaker, for workspace.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Wavemaker Agentic Access](https://apis.io/agentic-access/wavemaker-io/wavemaker-io-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [compareArgs](https://apis.io/schemas/wavemaker-io/wavemaker-io-compare-args/)
+- [composeArgs](https://apis.io/schemas/wavemaker-io/wavemaker-io-compose-args/)
+- [composeResult](https://apis.io/schemas/wavemaker-io/wavemaker-io-compose-result/)
+- [generateArgs](https://apis.io/schemas/wavemaker-io/wavemaker-io-generate-args/)
+- [reviewArgs](https://apis.io/schemas/wavemaker-io/wavemaker-io-review-args/)
+- [watchArgs](https://apis.io/schemas/wavemaker-io/wavemaker-io-watch-args/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Wavemaker Io Context](https://apis.io/jsonld/wavemaker-io/wavemaker-io-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Wavemaker Openapi Overlay](https://apis.io/overlays/wavemaker-io/wavemaker-io-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Wavemaker API Rules](https://apis.io/rules/wavemaker-io/wavemaker-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Wavemaker Authentication](https://apis.io/security/wavemaker-io/wavemaker-io-authentication/)
+- [Wavemaker Domain Security](https://apis.io/security/wavemaker-io/wavemaker-io-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Wavemaker Scopes](https://apis.io/scopes/wavemaker-io/wavemaker-io-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Wavemaker Plans Pricing](https://apis.io/plans/wavemaker-io/wavemaker-io-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Wavemaker Rate Limits](https://apis.io/rate-limits/wavemaker-io/wavemaker-io-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://wavemaker.io/)
+- [Documentation](https://wavemaker.io/docs)
+- [API reference](https://wavemaker.io/docs/api)
+- [Pricing](https://wavemaker.io/pricing)
+- [Sign up](https://wavemaker.io/signin?flow=signup)
+- [Support](https://wavemaker.io/help)
+- [Security](https://wavemaker.io/security)
+- [Terms of service](https://wavemaker.io/terms)
+- [Privacy policy](https://wavemaker.io/privacy)
+- [Status](https://wavemaker.io/status)
+
+## API Evangelist rating
+
+**Kin Score 70.6** — exemplar · rubric 0.42.1 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.3 |
+| Contract quality | 65.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 71.0 |
+| Developer ergonomics | 71.4 |
+| Access clarity | 59.1 |
+
+**Agent readiness 60.4** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
+| Oss Agent Tooling | na |
+| Cli | three_quarters (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 32.2** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/wavemaker-io/](https://apis.io/providers/wavemaker-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Wavemaker: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/wavemaker-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
